@@ -1,0 +1,217 @@
+ *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+    background:linear-gradient(
+    180deg,
+    #E8D8C4,
+    #C7B7A3,
+    #6D2932
+    );
+}
+
+.container{
+
+    width:100%;
+    max-width:900px;
+
+    background:#E8D8C4;
+
+    border-radius:30px;
+
+    padding:35px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+.greeting{
+    text-align:center;
+    color:#6D2932;
+    font-size:22px;
+}
+
+h1{
+    text-align:center;
+    color:#561C24;
+    font-size:55px;
+}
+
+.subtitle{
+    text-align:center;
+    margin-top:10px;
+    color:#6D2932;
+    margin-bottom:25px;
+}
+
+.input-box{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.input-box input{
+    flex:1;
+    padding:16px;
+    border:none;
+    outline:none;
+    border-radius:15px;
+    background:white;
+}
+
+#taskDate{
+    max-width:220px;
+}
+
+#addBtn{
+
+    width:70px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#561C24;
+
+    color:white;
+
+    font-size:28px;
+
+    cursor:pointer;
+}
+
+.stats{
+    display:flex;
+    gap:20px;
+    margin:25px 0;
+}
+
+.card{
+
+    flex:1;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    text-align:center;
+}
+
+.card h3{
+    color:#561C24;
+    font-size:28px;
+}
+
+.section-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.section-header h2{
+    color:#561C24;
+}
+
+#taskList{
+    list-style:none;
+}
+
+.task{
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    margin-bottom:15px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.left{
+    display:flex;
+    gap:15px;
+    align-items:flex-start;
+}
+
+.left input{
+    margin-top:5px;
+}
+
+.task-text{
+    font-size:17px;
+}
+
+.task-date{
+    font-size:13px;
+    color:#6D2932;
+    margin-top:5px;
+}
+
+.completed .task-text{
+    text-decoration:line-through;
+    opacity:.5;
+}
+
+.actions{
+    display:flex;
+    gap:10px;
+}
+
+.star,
+.delete{
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:10px;
+}
+
+.star{
+    background:none;
+    font-size:22px;
+    color:#6D2932;
+}
+
+.delete{
+    background:#561C24;
+    color:white;
+    padding:8px 12px;
+}
+
+@media(max-width:768px){
+
+    .input-box{
+        flex-direction:column;
+    }
+
+    #taskDate{
+        max-width:100%;
+    }
+
+    h1{
+        font-size:40px;
+    }
+}

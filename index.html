@@ -1,0 +1,77 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>To Do list App</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <p class="greeting">☕ Good Day!</p>
+
+    <h1>My To-Do List</h1>
+
+    <p class="subtitle">
+        Plan your day, stay productive.
+    </p>
+
+    <div class="input-box">
+
+        <input
+        type="text"
+        id="taskInput"
+        placeholder="Add a new task">
+
+        <input
+        type="datetime-local"
+        id="taskDate">
+
+        <button id="addBtn">
+            +
+        </button>
+
+    </div>
+
+    <div class="stats">
+
+        <div class="card">
+            <h3 id="totalTasks">0</h3>
+            <p>Total</p>
+        </div>
+
+        <div class="card">
+            <h3 id="completedTasks">0</h3>
+            <p>Completed</p>
+        </div>
+
+    </div>
+
+    <div class="task-section">
+
+        <div class="section-header">
+
+            <h2>☕ Tasks</h2>
+
+            <span id="todayDate"></span>
+
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
